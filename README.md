@@ -14,6 +14,10 @@ Taskbar Touch extends the desktop experience to a smartphone by providing a live
 - Mobile interaction with the desktop taskbar.
 - Integration of a Windows agent, a Chrome extension and a mobile application.
 - Companion interface designed for everyday desktop workflows.
+- Chrome and Microsoft Edge tab integration.
+- Window activation, minimization, maximization and movement.
+- Multi-monitor awareness and display selection.
+- Collapsible groups and touch-oriented interaction.
 
 ## Use Cases
 
@@ -25,9 +29,22 @@ Taskbar Touch extends the desktop experience to a smartphone by providing a live
 
 The project combines a Windows agent, a Google Chrome extension and a smartphone application. These components work together to provide a desktop-to-mobile interaction experience.
 
+The solution includes an Android application, a Windows agent and Chrome/Edge browser extensions. The agent handles desktop windows and display information while the browser integration exposes tab interactions.
+
+```mermaid
+flowchart LR
+    A[Android touch interface] <--> W[Windows agent]
+    W <--> B[Chrome / Edge extension]
+    W --> D[Windows desktop / displays]
+```
+
 ## Technology Stack
 
 Windows, Google Chrome extensions, mobile application development and inter-application communication.
+
+## Engineering Focus
+
+Cross-platform integration, Windows window management, Chromium browser integration and touch interface design. PWA-specific behavior remains a separate compatibility validation topic.
 
 ## Screenshots & Demonstrations
 
@@ -35,7 +52,9 @@ Visual demonstrations and screenshots will be added as the public documentation 
 
 ## Project Status
 
-This repository presents the project for professional portfolio and documentation purposes. It does not contain application source code, installers or downloadable builds. The description reflects the project's intended scope and is not a guarantee of production readiness or compatibility.
+**Functional application.**
+
+This repository is a public documentation showcase, not a software distribution. Source code, installers and downloadable builds are not included. Functional status does not imply universal hardware compatibility or independent certification.
 
 ## Roadmap
 
