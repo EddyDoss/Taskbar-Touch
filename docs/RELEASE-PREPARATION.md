@@ -16,6 +16,12 @@ The application consists of three cooperating components:
 
 The intended release will identify compatible versions of all three components, provide installation and pairing instructions, and document supported environments and known limitations.
 
+## Recovered materials
+
+- R10.2-HF2 unified source archive: Android and Windows source plus an existing browser extension package; no APK or EXE included.
+- Browser extension 0.4.2.1: ready-to-load ZIP recovered, SHA-256 `d94c133599b9b4f143af38da3359f0a26d54e4a943fd343b7122d0e6241f1713`. The recovered source's 64 JavaScript tests passed with simulated browser APIs; this is not live browser integration testing.
+- Visual references: Android compact-list and grouped-browser mockups, branding boards, English browser popup fixtures (light and dark), and English 30-second promotional video. Not yet uploaded to GitHub.
+
 ## Release checklist
 
 - [ ] Verify the source snapshot and confirm ownership and third-party distribution obligations.
@@ -26,8 +32,9 @@ The intended release will identify compatible versions of all three components, 
 - [ ] Document PWA compatibility and known limitations.
 - [ ] Review local network security, pairing behavior and any firewall requirements.
 - [ ] Add genuine screenshots of the Android interface and Windows agent.
-- [ ] Prepare a short demonstration video using the actual application interface.
-- [ ] Publish installation and removal instructions.
+- [x] Recover the existing English promotional video and Android design references; label them as illustrative.
+- [ ] Prepare or capture a demonstration using the actual released application interface.
+- [x] Publish draft [installation and removal instructions](INSTALLATION.md) based on the recovered source; validate against released builds before launch.
 - [ ] Confirm software distribution terms, third-party notices and support expectations.
 - [ ] Publish compatible artifacts to GitHub Releases with version notes and SHA-256 checksums.
 
