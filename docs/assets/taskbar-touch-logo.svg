@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <title>Taskbar Touch</title>
+  <path fill="#101C30" d="M26,4 L82,4 Q104,4 104,26 L104,82 Q104,104 82,104 L26,104 Q4,104 4,82 L4,26 Q4,4 26,4 Z"/>
+  <path fill="#3C9AFF" d="M15,26 L77,26 L77,40 L54,40 L54,84 L38,84 L38,40 L15,40 Z"/>
+  <path fill="#F3F7FF" d="M57,46 L96,46 L96,59 L83,59 L83,85 L69,85 L69,59 L57,59 Z"/>
+</svg>
