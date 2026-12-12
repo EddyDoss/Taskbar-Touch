@@ -1,0 +1,9 @@
+<resources>
+    <string name="r101_motion">Animations réduites</string>
+    <string name="r101_motion_hint">Supprimer les transitions, sans changer les gestes</string>
+    <string name="r101_solid">Surfaces opaques</string>
+    <string name="r101_solid_hint">Renforcer la présence des lignes et la lisibilité</string>
+    <string name="r101_close">Fermer</string>
+    <string name="r101_commands">Commandes rapides</string>
+    <string name="r101_device_settings">Réglages du PC</string>
+</resources>

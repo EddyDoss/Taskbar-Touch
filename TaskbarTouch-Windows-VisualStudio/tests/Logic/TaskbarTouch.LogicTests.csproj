@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><LangVersion>12</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/TaskbarTouch.Agent/Core/AgentProcessMode.cs" Link="Source/AgentProcessMode.cs" />
+    <Compile Include="../../src/TaskbarTouch.Agent/Browser/BrowserCapabilities.cs" Link="Source/BrowserCapabilities.cs" />
+    <Compile Include="../../src/TaskbarTouch.Agent/Remote/PowerConfirmationStore.cs" Link="Source/PowerConfirmationStore.cs" />
+    <Compile Include="../../src/TaskbarTouch.Agent/Remote/WindowLayout.cs" Link="Source/WindowLayout.cs" />
+    <Compile Include="../../src/TaskbarTouch.Agent/Browser/BundledExtension.cs" Link="Source/BundledExtension.cs" />
+    <Compile Include="../../src/TaskbarTouch.Agent/Browser/NativeFrames.cs" Link="Source/NativeFrames.cs" />
+    <Compile Include="../../src/TaskbarTouch.Agent/Browser/PwaWindowMatcher.cs" Link="Source/PwaWindowMatcher.cs" />
+    <Compile Include="../../src/TaskbarTouch.Agent/Windows/WindowAppIdentityResolver.cs" Link="Source/WindowAppIdentityResolver.cs" />
+  </ItemGroup>
+</Project>

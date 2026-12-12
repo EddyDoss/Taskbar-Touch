@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="r102_swipe_minimize">Minimize</string>
+    <string name="r102_swipe_close">Close</string>
+    <string name="r102_pin_group">Pin group at the top (session)</string>
+    <string name="r102_unpin_group">Unpin group</string>
+    <string name="r102_power_title">Power and session</string>
+    <string name="r102_power_hint">Confirmation is always required. Save your work on the PC.</string>
+    <string name="r102_shutdown">Shut down</string>
+    <string name="r102_restart">Restart</string>
+    <string name="r102_logoff">Sign out</string>
+    <string name="r102_power_confirm">This affects the paired PC, not your phone. Save your documents before continuing. Windows may ask you to intervene. Taskbar Touch will disconnect.</string>
+    <string name="r102_power_requested">Request sent to Windows. Check the PC for any unsaved-document prompts.</string>
+    <string name="r102_power_expired">Confirmation expired or already used. No new command was sent.</string>
+    <string name="r102_power_permission">Windows denied this action with the current permissions. Use the PC.</string>
+    <string name="r102_power_busy">A request was just submitted. Check the PC before trying again.</string>
+    <string name="r102_power_refused">Windows did not accept the request. Check the PC.</string>
+    <string name="r102_power_unavailable">Agent unavailable or command not supported. No power request was sent.</string>
+    <string name="r102_power_uncertain">Connection lost after the request. Check the PC before trying again: it may already have received it.</string>
+    <string name="r102_swipe_hint">Half swipe to minimize. Swipe further to close. Release to apply.</string>
+    <string name="r102_reconnecting">The extension is reconnecting. Try again after synchronization.</string>
+    <string name="r102_caps_unknown">Extension capabilities were not received. Reload it in the relevant browser profile.</string>
+    <string name="r102_caps_missing">This command was not advertised by the connected extension. Check the version in this Chrome/Edge profile.</string>
+    <string name="r102_tab_gone">This tab closed or moved since the last sync. Refresh the list.</string>
+    <string name="r102_demo_budget">Demo budget</string>
+    <string name="r102_demo_desktop">WHAT HAPPENS ON THE DEMO PC</string>
+    <string name="r102_demo_touch">YOUR TURN: TOUCH THE TASKBAR</string>
+    <string name="r102_demo_switch">Switch between one and three demo screens</string>
+    <string name="r102_demo_wait">Try the gesture: the demo desktop responds.</string>
+    <string name="r102_demo_pin">Pin at the top (simulation)</string>
+    <string name="r102_lesson_minimized">Window minimized, but still open in the taskbar.</string>
+    <string name="r102_step_1">Your favourite screen</string>
+    <string name="r102_step_2">Tap to bring it forward</string>
+    <string name="r102_step_3">Double-tap to maximize</string>
+    <string name="r102_step_4">Choose a destination</string>
+    <string name="r102_step_5">Half swipe: minimize</string>
+    <string name="r102_step_6">Swipe further: close</string>
+    <string name="r102_step_7">Long press for every action</string>
+    <string name="r102_lesson_half">Swipe the row left or right, stop around halfway, then release when “Minimize” appears. The window stays open.</string>
+    <string name="r102_lesson_full">Swipe further, beyond two thirds of the row. Release when “Close” appears. Everything here is simulated.</string>
+    <string name="r102_lesson_menu">Long press the row to display its commands. The real kiosk uses the same gestures; Start and the controls panel stay at the bottom.</string>
+    <string name="r102_demo_retry">Retry this exercise</string>
+    <string name="r102_demo_unpin">Unpin (simulation)</string>
+    <string name="r102_demo_settings">In the real kiosk, this gear opens preferences. For window actions, press and hold its row.</string>
+</resources>

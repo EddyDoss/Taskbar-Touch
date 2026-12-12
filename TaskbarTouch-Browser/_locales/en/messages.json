@@ -1,0 +1,83 @@
+{
+  "name": {
+    "message": "Taskbar Touch — Browser"
+  },
+  "description": {
+    "message": "Your Chrome and Edge tabs in Taskbar Touch, without detaching them."
+  },
+  "subtitle": {
+    "message": "Chrome / Edge extension"
+  },
+  "checking": {
+    "message": "Checking…"
+  },
+  "tabs": {
+    "message": "tabs"
+  },
+  "windows": {
+    "message": "windows"
+  },
+  "autolink": {
+    "message": "Automatic linking"
+  },
+  "linkhint": {
+    "message": "Launch the R10.2 agent: this extension has a stable ID, so there is no ID to copy. A fallback remains available in diagnostics below."
+  },
+  "diag": {
+    "message": "Diagnostics / fallback identifier"
+  },
+  "copyid": {
+    "message": "Copy my ID"
+  },
+  "copied": {
+    "message": "ID copied"
+  },
+  "idwarning": {
+    "message": "This ID identifies only the extension. Do not share the Android pairing PIN."
+  },
+  "sync": {
+    "message": "Synchronization enabled"
+  },
+  "browser": {
+    "message": "Detected browser"
+  },
+  "auto": {
+    "message": "Automatic"
+  },
+  "reconnect": {
+    "message": "Reconnect to PC"
+  },
+  "privacy": {
+    "message": "No page content or history is sent. Titles and icons are transferred locally to the paired phone."
+  },
+  "off": {
+    "message": "Synchronization disabled"
+  },
+  "connected": {
+    "message": "Connected to the Windows agent"
+  },
+  "disconnected": {
+    "message": "Windows agent not connected"
+  },
+  "workererror": {
+    "message": "Cannot reach the service worker"
+  },
+  "lastsent": {
+    "message": "last sent"
+  },
+  "hostmissing": {
+    "message": "Windows bridge not found: open the R10.2 agent and repair the Chrome/Edge connection."
+  },
+  "forbidden": {
+    "message": "Extension not authorized: repair the link in the agent or use the fallback ID."
+  },
+  "launch": {
+    "message": "Start TaskbarTouch.Agent.exe R10.2 on this PC."
+  },
+  "copyerror": {
+    "message": "Copy failed: select the displayed ID."
+  },
+  "agentpaused": {
+    "message": "Windows agent stopped. Start the agent, then click Reconnect to PC. Automatic retries are paused."
+  }
+}

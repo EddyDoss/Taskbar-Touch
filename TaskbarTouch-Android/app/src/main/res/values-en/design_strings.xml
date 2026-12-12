@@ -1,0 +1,9 @@
+<resources>
+    <string name="r101_motion">Reduce motion</string>
+    <string name="r101_motion_hint">Remove transitions without changing gestures</string>
+    <string name="r101_solid">Opaque surfaces</string>
+    <string name="r101_solid_hint">Increase row definition and readability</string>
+    <string name="r101_close">Close</string>
+    <string name="r101_commands">Quick actions</string>
+    <string name="r101_device_settings">PC settings</string>
+</resources>

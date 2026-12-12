@@ -1,0 +1,83 @@
+{
+  "name": {
+    "message": "Taskbar Touch — Navigateur"
+  },
+  "description": {
+    "message": "Vos onglets Chrome et Edge sur Taskbar Touch, sans détachement."
+  },
+  "subtitle": {
+    "message": "Extension Chrome / Edge"
+  },
+  "checking": {
+    "message": "Vérification…"
+  },
+  "tabs": {
+    "message": "onglets"
+  },
+  "windows": {
+    "message": "fenêtres"
+  },
+  "autolink": {
+    "message": "Association automatique"
+  },
+  "linkhint": {
+    "message": "Lancez l’agent R10.2 : l’extension fournie possède un ID stable, aucun ID à copier. Le diagnostic ci-dessous conserve une méthode de secours."
+  },
+  "diag": {
+    "message": "Diagnostic / identifiant de secours"
+  },
+  "copyid": {
+    "message": "Copier mon ID"
+  },
+  "copied": {
+    "message": "ID copié"
+  },
+  "idwarning": {
+    "message": "Cet ID identifie uniquement l’extension. Ne partagez pas le PIN d’association Android."
+  },
+  "sync": {
+    "message": "Synchronisation active"
+  },
+  "browser": {
+    "message": "Navigateur identifié"
+  },
+  "auto": {
+    "message": "Automatique"
+  },
+  "reconnect": {
+    "message": "Reconnecter au PC"
+  },
+  "privacy": {
+    "message": "Aucun contenu de page ni historique envoyé. Titres et icônes transitent localement vers le téléphone associé."
+  },
+  "off": {
+    "message": "Synchronisation désactivée"
+  },
+  "connected": {
+    "message": "Connecté à l’agent Windows"
+  },
+  "disconnected": {
+    "message": "Agent Windows non connecté"
+  },
+  "workererror": {
+    "message": "Impossible de joindre le service worker"
+  },
+  "lastsent": {
+    "message": "dernier envoi"
+  },
+  "hostmissing": {
+    "message": "Pont Windows absent : ouvrez l’agent R10.2 puis Réparer la connexion Chrome/Edge."
+  },
+  "forbidden": {
+    "message": "Extension non autorisée : réparez la liaison dans l’agent ou utilisez l’ID de secours."
+  },
+  "launch": {
+    "message": "Lancez TaskbarTouch.Agent.exe R10.2 sur ce PC."
+  },
+  "copyerror": {
+    "message": "Copie impossible : sélectionnez l’ID affiché."
+  },
+  "agentpaused": {
+    "message": "Agent Windows arrêté. Relancez l’agent, puis cliquez sur Reconnecter au PC. Les tentatives automatiques sont en pause."
+  }
+}

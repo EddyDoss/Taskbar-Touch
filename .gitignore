@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+**/.gradle/
+**/.idea/
+**/.vs/
+**/build/
+**/SORTIE/
+*.apk
+*.aab
+*.exe
+*.pdb
+local.properties
+.DS_Store

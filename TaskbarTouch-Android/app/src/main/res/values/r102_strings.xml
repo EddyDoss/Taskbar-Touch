@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="r102_swipe_minimize">Réduire</string>
+    <string name="r102_swipe_close">Fermer</string>
+    <string name="r102_pin_group">Épingler le groupe en haut (session)</string>
+    <string name="r102_unpin_group">Retirer le groupe des favoris</string>
+    <string name="r102_power_title">Alimentation et session</string>
+    <string name="r102_power_hint">Une confirmation est toujours demandée. Enregistrez votre travail sur le PC.</string>
+    <string name="r102_shutdown">Arrêter le PC</string>
+    <string name="r102_restart">Redémarrer</string>
+    <string name="r102_logoff">Fermer la session</string>
+    <string name="r102_power_confirm">Cette action concerne le PC associé, pas le téléphone. Enregistrez vos documents avant de continuer. Windows peut demander votre intervention. La connexion à Taskbar Touch sera interrompue.</string>
+    <string name="r102_power_requested">Demande envoyée à Windows. Le PC peut demander confirmation pour vos documents.</string>
+    <string name="r102_power_expired">Confirmation expirée ou déjà utilisée. Aucune nouvelle commande envoyée.</string>
+    <string name="r102_power_permission">Windows refuse cette action avec les droits actuels. Utilisez le PC.</string>
+    <string name="r102_power_busy">Une demande vient déjà d’être envoyée. Vérifiez le PC avant de recommencer.</string>
+    <string name="r102_power_refused">Windows n’a pas accepté la demande. Vérifiez le PC.</string>
+    <string name="r102_power_unavailable">Agent inaccessible ou commande indisponible. Aucune demande d’arrêt envoyée.</string>
+    <string name="r102_power_uncertain">Connexion interrompue après la demande. Vérifiez le PC avant de recommencer : elle a peut-être déjà été reçue.</string>
+    <string name="r102_swipe_hint">Glissement à mi-course : réduire. Plus loin : fermer. Relâchez pour appliquer.</string>
+    <string name="r102_reconnecting">L’extension se reconnecte. Réessayez après la synchronisation.</string>
+    <string name="r102_caps_unknown">Capacités de l’extension non reçues. Rechargez-la dans le profil du navigateur concerné.</string>
+    <string name="r102_caps_missing">Cette commande n’est pas annoncée par l’extension connectée. Vérifiez la version dans ce profil Chrome/Edge.</string>
+    <string name="r102_tab_gone">Onglet fermé ou déplacé depuis la dernière synchronisation. Actualisez la liste.</string>
+    <string name="r102_demo_budget">Budget de démonstration</string>
+    <string name="r102_demo_desktop">CE QUI SE PASSE SUR LE PC FICTIF</string>
+    <string name="r102_demo_touch">À VOUS : TOUCHEZ LA BARRE DES TÂCHES</string>
+    <string name="r102_demo_switch">Changer entre un et trois écrans fictifs</string>
+    <string name="r102_demo_wait">Essayez le geste : le bureau fictif réagit.</string>
+    <string name="r102_demo_pin">Épingler en haut (simulation)</string>
+    <string name="r102_lesson_minimized">Fenêtre réduite, mais toujours ouverte dans la barre des tâches.</string>
+    <string name="r102_step_1">Votre écran favori</string>
+    <string name="r102_step_2">Un appui pour retrouver</string>
+    <string name="r102_step_3">Deux appuis pour agrandir</string>
+    <string name="r102_step_4">Une destination précise</string>
+    <string name="r102_step_5">À mi-course : réduire</string>
+    <string name="r102_step_6">Plus loin : fermer</string>
+    <string name="r102_step_7">Toutes les actions au maintien</string>
+    <string name="r102_lesson_half">Glissez la ligne à gauche ou à droite, arrêtez-vous vers la moitié, puis relâchez quand « Réduire » apparaît. La fenêtre reste ouverte.</string>
+    <string name="r102_lesson_full">Glissez plus loin, au-delà des deux tiers de la ligne. Relâchez quand « Fermer » apparaît. Tout reste fictif ici.</string>
+    <string name="r102_lesson_menu">Maintenez la ligne pour afficher ses commandes. Le kiosque réel garde les mêmes gestes ; Démarrer et la télécommande restent en bas.</string>
+    <string name="r102_demo_retry">Recommencer cet exercice</string>
+    <string name="r102_demo_unpin">Retirer des favoris (simulation)</string>
+    <string name="r102_demo_settings">Dans le kiosque réel, cette roue dentée ouvre les préférences. Pour les actions d’une fenêtre, maintenez sa ligne.</string>
+</resources>

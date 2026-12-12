@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>12</LangVersion>
+    <AssemblyName>TaskbarTouch.Agent</AssemblyName>
+    <RootNamespace>TaskbarTouch.Agent</RootNamespace>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationIcon>Assets\TaskbarTouch.ico</ApplicationIcon>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <ApplicationUseCompatibleTextRendering>false</ApplicationUseCompatibleTextRendering>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <Version>0.4.2.1</Version>
+    <Deterministic>true</Deterministic>
+    <PublishSingleFile Condition="'$(RuntimeIdentifier)' == 'win-x64'">true</PublishSingleFile>
+    <SelfContained Condition="'$(RuntimeIdentifier)' == 'win-x64'">true</SelfContained>
+    <PublishTrimmed>false</PublishTrimmed>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+  <!-- R10.2-HF1: an overlay update must not compile the retired remote-tray prototype.
+       Exclude it even if the old .cs file remains in a user's existing checkout. -->
+  <ItemGroup>
+    <Compile Remove="Remote\TrayAccess.cs" />
+  </ItemGroup>
+  <Target Name="ExplainRetiredTraySource" BeforeTargets="CoreCompile"
+          Condition="Exists('$(MSBuildProjectDirectory)\Remote\TrayAccess.cs')">
+    <Message Importance="high" Text="R10.2-HF1: ancien Remote/TrayAccess.cs ignore. Le tray distant a ete retire ; aucune reference UI Automation a ajouter." />
+  </Target>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <!-- HF2: defend against explicit/late re-inclusion of the removed remote-tray source. -->
+  <Target Name="TaskbarTouchRetiredTrayGuardHF2" BeforeTargets="CoreCompile">
+    <ItemGroup>
+      <Compile Remove="@(Compile)" Condition="'%(Compile.Filename)%(Compile.Extension)' == 'TrayAccess.cs'" />
+    </ItemGroup>
+    <Message Importance="high" Text="[HF2] Projet compile : $(MSBuildProjectFullPath). Le module distant TrayAccess.cs est exclu." />
+  </Target>
+</Project>

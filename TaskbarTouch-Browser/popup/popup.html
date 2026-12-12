@@ -1,0 +1,9 @@
+<!doctype html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Taskbar Touch</title><link rel="stylesheet" href="popup.css"></head>
+<body><main><header><img src="../assets/icon-48.png" width="44" height="44" alt="Taskbar Touch"><div><strong>Taskbar Touch</strong><small data-i18n="subtitle"></small></div></header>
+<div class="status" aria-live="polite"><span class="dot" id="dot"></span><span id="status" data-i18n="checking"></span></div>
+<section class="metrics"><div><span id="tabs">—</span><small data-i18n="tabs"></small></div><div><span id="windows">—</span><small data-i18n="windows"></small></div></section>
+<section><label data-i18n="autolink"></label><p class="hint" data-i18n="linkhint"></p></section>
+<details><summary data-i18n="diag"></summary><code id="extension-id"></code><button id="copy-id" data-i18n="copyid"></button><p class="hint" data-i18n="idwarning"></p></details>
+<section class="settings"><label class="toggle"><span data-i18n="sync"></span><input id="enabled" type="checkbox" checked></label><label for="browser" data-i18n="browser"></label><select id="browser"><option value="auto" data-i18n="auto"></option><option value="chrome">Google Chrome</option><option value="edge">Microsoft Edge</option></select></section>
+<p id="details" class="hint error"></p><button class="primary" id="reconnect" data-i18n="reconnect"></button><footer data-i18n="privacy"></footer></main><script type="module" src="popup.js"></script></body></html>

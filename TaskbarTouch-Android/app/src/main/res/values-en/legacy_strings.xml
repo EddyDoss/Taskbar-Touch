@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string-array name="legacy_translation">
+        <item>Close</item>
+        <item>Cancel</item>
+        <item>Got it</item>
+        <item>Try again</item>
+        <item>Pair</item>
+        <item>Forget</item>
+        <item>Clear all</item>
+        <item>Settings</item>
+        <item>None</item>
+        <item>No open windows on the PC</item>
+        <item>Looking for the paired PC…\nTap to check the connection</item>
+        <item>Looking for your PC…</item>
+        <item>PC connected</item>
+        <item>Reconnecting automatically…</item>
+        <item>Activate using favorite monitor</item>
+        <item>Minimize window</item>
+        <item>Maximize / Restore</item>
+        <item>Unpin from favorites</item>
+        <item>Pin this tab</item>
+        <item>Pin at the top</item>
+        <item>Hide from Taskbar Touch</item>
+        <item>View full title</item>
+        <item>Move to monitor</item>
+        <item>Close this tab</item>
+        <item>Close window</item>
+        <item>Hidden in Taskbar Touch (still open)</item>
+        <item>Collapse group</item>
+        <item>Expand group</item>
+        <item>Close all windows / tabs in this group…</item>
+        <item>Hide group from Taskbar Touch</item>
+        <item>PC not connected: cannot close</item>
+        <item>Close windows individually: not all their tabs have been identified.</item>
+        <item>Application hidden from Taskbar Touch</item>
+        <item>Hidden items</item>
+        <item>No hidden applications or windows.</item>
+        <item>Tap an item to show it again</item>
+        <item>Show all</item>
+        <item>Maximization refused</item>
+        <item>Close request refused</item>
+        <item>No monitor detected</item>
+        <item>Actual Windows layout</item>
+        <item>Tap a monitor to select it as favorite.</item>
+        <item>PC address (HTTPS)</item>
+        <item>Invalid address</item>
+        <item>Check the PC certificate</item>
+        <item>The fingerprint matches</item>
+        <item>PC unreachable</item>
+        <item>6-digit PIN</item>
+        <item>Windows pairing code</item>
+        <item>PIN code: 6 digits required</item>
+        <item>Pairing rejected</item>
+        <item>Forget this PC?</item>
+        <item>Favorite monitor</item>
+        <item>Clear session favorites?</item>
+        <item>Monitor {0}</item>
+        <item>Monitor ?</item>
+        <item>Monitor {0} · current</item>
+        <item>{0} items · Expanded</item>
+        <item>{0} items · Expand</item>
+        <item>{0} · {1} items · Expanded</item>
+        <item>{0} · {1} items · Expand</item>
+        <item>★ Favorite · {0}</item>
+        <item>Application: {0}</item>
+        <item>Session: {0}</item>
+        <item>{0} close request(s) sent</item>
+        <item>{0} request(s) sent, {1} failed</item>
+        <item>Close {0}?</item>
+        <item>Untitled</item>
+        <item>STEP {0} / 5</item>
+        <item>Your windows at your fingertips</item>
+        <item>Find your Windows tasks on your phone and tap a monitor to move them. No extra display and no typing needed day to day.</item>
+        <item>Get started</item>
+        <item>Set up the Windows agent</item>
+        <item>1. On your PC, open TaskbarTouch-Windows-VisualStudio.\n2. Build and launch TaskbarTouch.Agent.exe.\n3. Find the TT icon next to the Windows clock.\n4. Right-click TT → Open Taskbar Touch to display the pairing code.</item>
+        <item>The published agent is self-contained: no .NET runtime is required on the target PC. Your phone and PC must be able to communicate on the same local network.</item>
+        <item>The agent is running</item>
+        <item>Find your PC</item>
+        <item>Automatic local discovery. If your network blocks device discovery, enter the IP address below.</item>
+        <item>Searching for PCs…</item>
+        <item>Enter IP address / port</item>
+        <item>Search again</item>
+        <item>Pair once</item>
+        <item>Check the certificate fingerprint in the agent window on your PC. Confirm the same fingerprint on your phone, then enter the PIN shown on Windows.</item>
+        <item>Pairing is saved. Future connections will be automatic, even after the local IP address changes.</item>
+        <item>Back to discovered PCs</item>
+        <item>Connection configured</item>
+        <item>Your PC and phone are paired. The task list appears automatically when the agent is running and reachable over the local network.</item>
+        <item>Open my taskbar</item>
+        <item>Searching…</item>
+        <item>No PC found yet.</item>
+        <item>PCs discovered on the network:</item>
+        <item>{0}\n\nSHA-256 fingerprint:\n{1}\n\nCompare it with the Windows agent. Do not continue if the values differ.</item>
+        <item>Pairing code</item>
+        <item>Activate</item>
+        <item>View actual monitor layout</item>
+        <item>PC connection status</item>
+        <item>Open settings</item>
+        <item>Window</item>
+        <item>Continue</item>
+        <item>Activate in place</item>
+        <item>Close the {0} group?</item>
+        <item>Close {0} item(s)</item>
+        <item>{0} window(s) or tab(s) will receive a close request.</item>
+        <item>\nWarning: {0} session favorite(s) also belong to this group.</item>
+        <item>\nApplications with unsaved changes may ask for confirmation on the PC.</item>
+        <item>\n{0} browser window(s) excluded to protect hidden tabs. Use their own row for explicit closure.</item>
+        <item>Unable to close: {0}</item>
+        <item>Unable to perform action: {0}</item>
+        <item>Unable to minimize: {0}</item>
+        <item>Unable to reach {0}:{1} over HTTPS.\n{2}</item>
+        <item>Simulation: 1 monitor</item>
+        <item>Simulation: 3 monitors</item>
+        <item>Demo window restored</item>
+        <item>No favorite: stays on its monitor</item>
+        <item>Current Windows state: {0}</item>
+    </string-array>
+</resources>

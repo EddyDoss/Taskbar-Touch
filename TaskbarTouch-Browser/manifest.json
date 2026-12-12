@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_name__",
+  "short_name": "Taskbar Touch",
+  "description": "__MSG_description__",
+  "version": "0.4.2.1",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "tabs",
+    "nativeMessaging",
+    "favicon",
+    "alarms",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Taskbar Touch Browser — statut",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "assets/icon-16.png",
+      "32": "assets/icon-32.png"
+    }
+  },
+  "icons": {
+    "16": "assets/icon-16.png",
+    "32": "assets/icon-32.png",
+    "48": "assets/icon-48.png",
+    "128": "assets/icon-128.png"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtA2xHjQzdT2GLsMN9Dc6ikuezuOg4f4hnZ3DJwtCId7r7Z2kdOyo7Ol1YWJjbp1+zw9eCVi1cNsTcHucmssUrd7TdpXqCFynrL32SYsKn53uHT+xxmo+chKF/5C0A1J1EILo3Z0chKTqCYtHyednFN1Mp7UbnF1S4uBqC6J1+2XS5z3MOC8lE3FcBd7otJ6beexPM6YXev9Qcd9pXTeBW8Gml+vbyFX+lDECoCouvjZkAzj1tmB9OCO9j4o7PI7g0rKlHykS/TGhDmvX3N73mvRc/Ir8L/XaR8jXXStt0tHCzVO7SFkkLmjd+okPvpAaDh0Fj7g/zU1bPWkBauoUmwIDAQAB",
+  "default_locale": "fr"
+}

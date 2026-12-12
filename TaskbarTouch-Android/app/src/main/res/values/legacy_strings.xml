@@ -1,0 +1,237 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string-array name="legacy_source" translatable="false">
+        <item>Fermer</item>
+        <item>Annuler</item>
+        <item>Compris</item>
+        <item>Réessayer</item>
+        <item>Associer</item>
+        <item>Oublier</item>
+        <item>Tout retirer</item>
+        <item>Paramètres</item>
+        <item>Aucun</item>
+        <item>Aucune fenêtre ouverte sur le PC</item>
+        <item>Recherche du PC associé…\nTouchez pour vérifier la connexion</item>
+        <item>Recherche de votre PC…</item>
+        <item>PC connecté</item>
+        <item>Reconnexion automatique…</item>
+        <item>Activer sur l\'écran favori</item>
+        <item>Réduire la fenêtre</item>
+        <item>Agrandir / Restaurer</item>
+        <item>Retirer des favoris</item>
+        <item>Épingler cet onglet</item>
+        <item>Épingler en haut</item>
+        <item>Masquer de Taskbar Touch</item>
+        <item>Voir le titre complet</item>
+        <item>Déplacer vers un écran</item>
+        <item>Fermer cet onglet</item>
+        <item>Fermer la fenêtre</item>
+        <item>Masqué dans Taskbar Touch (toujours ouvert)</item>
+        <item>Replier le groupe</item>
+        <item>Déplier le groupe</item>
+        <item>Fermer toutes les fenêtres / onglets du groupe…</item>
+        <item>Masquer le groupe dans Taskbar Touch</item>
+        <item>PC non connecté : fermeture impossible</item>
+        <item>Fermez les fenêtres individuellement : leurs onglets ne sont pas tous identifiés.</item>
+        <item>Application masquée dans Taskbar Touch</item>
+        <item>Éléments masqués</item>
+        <item>Aucune application ou fenêtre masquée.</item>
+        <item>Toucher un élément pour le réafficher</item>
+        <item>Tout réafficher</item>
+        <item>Agrandissement refusé</item>
+        <item>Fermeture refusée</item>
+        <item>Aucun écran détecté</item>
+        <item>Disposition réelle de Windows</item>
+        <item>Touchez un écran pour le choisir comme favori.</item>
+        <item>Adresse du PC (HTTPS)</item>
+        <item>Adresse invalide</item>
+        <item>Vérifier le certificat du PC</item>
+        <item>L\'empreinte correspond</item>
+        <item>PC inaccessible</item>
+        <item>Code PIN à 6 chiffres</item>
+        <item>Code d\'association Windows</item>
+        <item>Code PIN : 6 chiffres requis</item>
+        <item>Appairage refusé</item>
+        <item>Oublier ce PC ?</item>
+        <item>Écran favori</item>
+        <item>Retirer les favoris de session ?</item>
+        <item>Écran {0}</item>
+        <item>Écran ?</item>
+        <item>Écran {0} · actuel</item>
+        <item>{0} éléments · Déplié</item>
+        <item>{0} éléments · Ouvrir</item>
+        <item>{0} · {1} éléments · Déplié</item>
+        <item>{0} · {1} éléments · Ouvrir</item>
+        <item>★ Favori · {0}</item>
+        <item>Application : {0}</item>
+        <item>Session : {0}</item>
+        <item>{0} demande(s) de fermeture envoyée(s)</item>
+        <item>{0} demande(s) envoyée(s), {1} échec(s)</item>
+        <item>Fermer {0} ?</item>
+        <item>Sans titre</item>
+        <item>ÉTAPE {0} / 5</item>
+        <item>Vos fenêtres, au bout du doigt</item>
+        <item>Retrouvez les fenêtres de Windows sur le téléphone, puis touchez un écran pour les y placer. Aucun écran secondaire, aucune saisie au quotidien.</item>
+        <item>Commencer</item>
+        <item>Installer l\'agent Windows</item>
+        <item>1. Sur votre PC, ouvrez le dossier TaskbarTouch-Windows-VisualStudio.\n2. Publiez puis lancez TaskbarTouch.Agent.exe.\n3. Retrouvez l\'icône TT près de l\'horloge Windows.\n4. Clic droit sur TT → Ouvrir Taskbar Touch pour voir le code d\'association.</item>
+        <item>L\'agent est portable : aucun runtime .NET à installer sur le PC cible. Le PC et le téléphone doivent pouvoir communiquer sur le même réseau local.</item>
+        <item>L\'agent est lancé</item>
+        <item>Trouver votre PC</item>
+        <item>Découverte automatique Wi-Fi. Si votre réseau bloque les échanges entre appareils, utilisez la saisie d\'adresse IP ci-dessous.</item>
+        <item>Recherche des PC…</item>
+        <item>Entrer l\'adresse IP / port</item>
+        <item>Relancer la recherche</item>
+        <item>Associer une seule fois</item>
+        <item>Sur le PC, vérifiez l\'empreinte du certificat dans la fenêtre de l\'agent. Confirmez la même empreinte sur le téléphone et saisissez le code PIN affiché côté Windows.</item>
+        <item>L\'association est enregistrée. Les prochaines connexions seront automatiques, même après changement de l\'adresse IP locale.</item>
+        <item>Revenir aux PC trouvés</item>
+        <item>Connexion configurée</item>
+        <item>Le PC et le téléphone sont associés. Dès que l\'agent est actif et joignable en Wi-Fi, la liste des fenêtres apparaît automatiquement.</item>
+        <item>Ouvrir ma barre des tâches</item>
+        <item>Recherche en cours…</item>
+        <item>Aucun PC trouvé pour l\'instant.</item>
+        <item>PC détectés sur le réseau :</item>
+        <item>{0}\n\nEmpreinte SHA-256 :\n{1}\n\nComparez avec celle affichée sur l\'agent Windows. Ne continuez pas en cas de différence.</item>
+        <item>Code d’association</item>
+        <item>Activer</item>
+        <item>Voir la disposition réelle des moniteurs</item>
+        <item>État de connexion au PC</item>
+        <item>Ouvrir les paramètres</item>
+        <item>Fenêtre</item>
+        <item>Continuer</item>
+        <item>Activer sur place</item>
+        <item>Fermer le groupe {0} ?</item>
+        <item>Fermer {0} élément(s)</item>
+        <item>{0} fenêtre(s) ou onglet(s) vont recevoir une demande de fermeture.</item>
+        <item>\nAttention : {0} favori(s) font aussi partie du groupe.</item>
+        <item>\nLes applications avec des modifications non enregistrées peuvent afficher une confirmation sur le PC.</item>
+        <item>\n{0} fenêtre(s) navigateur non fermée(s) globalement pour protéger les onglets masqués. Utilisez leur ligne pour une fermeture explicite.</item>
+        <item>Fermeture impossible : {0}</item>
+        <item>Action impossible : {0}</item>
+        <item>Réduction impossible : {0}</item>
+        <item>Impossible de joindre {0}:{1} en HTTPS.\n{2}</item>
+        <item>Simulation : 1 écran</item>
+        <item>Simulation : 3 écrans</item>
+        <item>Fenêtre fictive restaurée</item>
+        <item>Sans favori : reste sur son écran</item>
+        <item>État Windows actuel : {0}</item>
+    </string-array>
+    <string-array name="legacy_translation">
+        <item>Fermer</item>
+        <item>Annuler</item>
+        <item>Compris</item>
+        <item>Réessayer</item>
+        <item>Associer</item>
+        <item>Oublier</item>
+        <item>Tout retirer</item>
+        <item>Paramètres</item>
+        <item>Aucun</item>
+        <item>Aucune fenêtre ouverte sur le PC</item>
+        <item>Recherche du PC associé…\nTouchez pour vérifier la connexion</item>
+        <item>Recherche de votre PC…</item>
+        <item>PC connecté</item>
+        <item>Reconnexion automatique…</item>
+        <item>Activer sur l\'écran favori</item>
+        <item>Réduire la fenêtre</item>
+        <item>Agrandir / Restaurer</item>
+        <item>Retirer des favoris</item>
+        <item>Épingler cet onglet</item>
+        <item>Épingler en haut</item>
+        <item>Masquer de Taskbar Touch</item>
+        <item>Voir le titre complet</item>
+        <item>Déplacer vers un écran</item>
+        <item>Fermer cet onglet</item>
+        <item>Fermer la fenêtre</item>
+        <item>Masqué dans Taskbar Touch (toujours ouvert)</item>
+        <item>Replier le groupe</item>
+        <item>Déplier le groupe</item>
+        <item>Fermer toutes les fenêtres / onglets du groupe…</item>
+        <item>Masquer le groupe dans Taskbar Touch</item>
+        <item>PC non connecté : fermeture impossible</item>
+        <item>Fermez les fenêtres individuellement : leurs onglets ne sont pas tous identifiés.</item>
+        <item>Application masquée dans Taskbar Touch</item>
+        <item>Éléments masqués</item>
+        <item>Aucune application ou fenêtre masquée.</item>
+        <item>Toucher un élément pour le réafficher</item>
+        <item>Tout réafficher</item>
+        <item>Agrandissement refusé</item>
+        <item>Fermeture refusée</item>
+        <item>Aucun écran détecté</item>
+        <item>Disposition réelle de Windows</item>
+        <item>Touchez un écran pour le choisir comme favori.</item>
+        <item>Adresse du PC (HTTPS)</item>
+        <item>Adresse invalide</item>
+        <item>Vérifier le certificat du PC</item>
+        <item>L\'empreinte correspond</item>
+        <item>PC inaccessible</item>
+        <item>Code PIN à 6 chiffres</item>
+        <item>Code d\'association Windows</item>
+        <item>Code PIN : 6 chiffres requis</item>
+        <item>Appairage refusé</item>
+        <item>Oublier ce PC ?</item>
+        <item>Écran favori</item>
+        <item>Retirer les favoris de session ?</item>
+        <item>Écran {0}</item>
+        <item>Écran ?</item>
+        <item>Écran {0} · actuel</item>
+        <item>{0} éléments · Déplié</item>
+        <item>{0} éléments · Ouvrir</item>
+        <item>{0} · {1} éléments · Déplié</item>
+        <item>{0} · {1} éléments · Ouvrir</item>
+        <item>★ Favori · {0}</item>
+        <item>Application : {0}</item>
+        <item>Session : {0}</item>
+        <item>{0} demande(s) de fermeture envoyée(s)</item>
+        <item>{0} demande(s) envoyée(s), {1} échec(s)</item>
+        <item>Fermer {0} ?</item>
+        <item>Sans titre</item>
+        <item>ÉTAPE {0} / 5</item>
+        <item>Vos fenêtres, au bout du doigt</item>
+        <item>Retrouvez les fenêtres de Windows sur le téléphone, puis touchez un écran pour les y placer. Aucun écran secondaire, aucune saisie au quotidien.</item>
+        <item>Commencer</item>
+        <item>Installer l\'agent Windows</item>
+        <item>1. Sur votre PC, ouvrez le dossier TaskbarTouch-Windows-VisualStudio.\n2. Publiez puis lancez TaskbarTouch.Agent.exe.\n3. Retrouvez l\'icône TT près de l\'horloge Windows.\n4. Clic droit sur TT → Ouvrir Taskbar Touch pour voir le code d\'association.</item>
+        <item>L\'agent est portable : aucun runtime .NET à installer sur le PC cible. Le PC et le téléphone doivent pouvoir communiquer sur le même réseau local.</item>
+        <item>L\'agent est lancé</item>
+        <item>Trouver votre PC</item>
+        <item>Découverte automatique Wi-Fi. Si votre réseau bloque les échanges entre appareils, utilisez la saisie d\'adresse IP ci-dessous.</item>
+        <item>Recherche des PC…</item>
+        <item>Entrer l\'adresse IP / port</item>
+        <item>Relancer la recherche</item>
+        <item>Associer une seule fois</item>
+        <item>Sur le PC, vérifiez l\'empreinte du certificat dans la fenêtre de l\'agent. Confirmez la même empreinte sur le téléphone et saisissez le code PIN affiché côté Windows.</item>
+        <item>L\'association est enregistrée. Les prochaines connexions seront automatiques, même après changement de l\'adresse IP locale.</item>
+        <item>Revenir aux PC trouvés</item>
+        <item>Connexion configurée</item>
+        <item>Le PC et le téléphone sont associés. Dès que l\'agent est actif et joignable en Wi-Fi, la liste des fenêtres apparaît automatiquement.</item>
+        <item>Ouvrir ma barre des tâches</item>
+        <item>Recherche en cours…</item>
+        <item>Aucun PC trouvé pour l\'instant.</item>
+        <item>PC détectés sur le réseau :</item>
+        <item>{0}\n\nEmpreinte SHA-256 :\n{1}\n\nComparez avec celle affichée sur l\'agent Windows. Ne continuez pas en cas de différence.</item>
+        <item>Code d’association</item>
+        <item>Activer</item>
+        <item>Voir la disposition réelle des moniteurs</item>
+        <item>État de connexion au PC</item>
+        <item>Ouvrir les paramètres</item>
+        <item>Fenêtre</item>
+        <item>Continuer</item>
+        <item>Activer sur place</item>
+        <item>Fermer le groupe {0} ?</item>
+        <item>Fermer {0} élément(s)</item>
+        <item>{0} fenêtre(s) ou onglet(s) vont recevoir une demande de fermeture.</item>
+        <item>\nAttention : {0} favori(s) font aussi partie du groupe.</item>
+        <item>\nLes applications avec des modifications non enregistrées peuvent afficher une confirmation sur le PC.</item>
+        <item>\n{0} fenêtre(s) navigateur non fermée(s) globalement pour protéger les onglets masqués. Utilisez leur ligne pour une fermeture explicite.</item>
+        <item>Fermeture impossible : {0}</item>
+        <item>Action impossible : {0}</item>
+        <item>Réduction impossible : {0}</item>
+        <item>Impossible de joindre {0}:{1} en HTTPS.\n{2}</item>
+        <item>Simulation : 1 écran</item>
+        <item>Simulation : 3 écrans</item>
+        <item>Fenêtre fictive restaurée</item>
+        <item>Sans favori : reste sur son écran</item>
+        <item>État Windows actuel : {0}</item>
+    </string-array>
+</resources>

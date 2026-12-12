@@ -1,8 +1,10 @@
 # Taskbar Touch
 
+<img src="docs/assets/taskbar-touch-logo.svg" width="96" alt="Taskbar Touch logo">
+
 > Interactive Windows taskbar mirroring and control from a smartphone.
 
-**Repository status:** Public project showcase · Free distribution in preparation · Documentation only
+**Repository status:** Public source snapshot R10.2-HF2 · Free binary distribution in preparation
 
 ## Overview
 
@@ -80,13 +82,19 @@ See the [workflow and operational impact case study](docs/BUSINESS-IMPACT.md) fo
 
 ## Screenshots & Demonstrations
 
-Existing Android design references, browser-extension test fixtures and an English promotional video have been recovered. They are being prepared for publication; mockups and simulated fixtures will be labeled as such, rather than presented as current live screenshots.
+The following recovered concept views illustrate the intended mobile experience. They are design mockups, not live screenshots of the current build.
+
+| Compact taskbar view | Expanded browser group |
+| --- | --- |
+| <img src="docs/assets/android-compact-list-mockup.jpg" width="240" alt="Compact taskbar list mockup"> | <img src="docs/assets/android-browser-group-mockup.jpg" width="240" alt="Expanded browser group mockup"> |
+
+See the [visual gallery](docs/VISUALS.md) for additional browser extension fixtures and a promotional preview. The full promotional video has been recovered but is not published here.
 
 ## Project Status
 
 **Functional application.**
 
-This repository is a public documentation showcase, not a software distribution. Source code, installers and downloadable builds are not included. Functional status does not imply universal hardware compatibility or independent certification.
+This repository contains the recovered R10.2-HF2 source snapshot and project documentation. Compiled Windows and Android releases are not yet available. Functional status does not imply universal hardware compatibility or independent certification.
 
 ## Roadmap
 
@@ -100,7 +108,15 @@ See the [installation and pairing guide](docs/INSTALLATION.md) for requirements,
 
 ## Source and build status
 
-The R10.2-HF2 source snapshot has been recovered and reviewed. Source publication and downloadable builds are being prepared; they are not yet available in this repository.
+The R10.2-HF2 source snapshot is now available in the repository. See the [source snapshot and build notes](docs/SOURCE-SNAPSHOT.md).
+
+| Component | Source directory |
+| --- | --- |
+| Android | [TaskbarTouch-Android](TaskbarTouch-Android/) |
+| Windows agent | [TaskbarTouch-Windows-VisualStudio](TaskbarTouch-Windows-VisualStudio/) |
+| Chrome / Edge | [TaskbarTouch-Browser](TaskbarTouch-Browser/) |
+
+The source was transferred with file-level Git blob verification. No new native builds were compiled or validated during publication.
 
 The Android build script expects JDK 17 and Android SDK platform 36. It invokes the Gradle wrapper to produce a debug APK. The Windows build targets .NET 8 and provides a portable executable publishing script. The browser component can be loaded as an unpacked Chrome/Edge extension. Matching versions of the three components should be used.
 
@@ -108,7 +124,7 @@ No new APK or Windows executable has been compiled or validated during this docu
 
 ## Availability & Licensing
 
-Taskbar Touch is planned to be available free of charge. Downloadable builds are not yet published; the repository currently provides documentation only. Free-of-charge distribution does not imply open-source licensing. Source and binary availability will be stated here once the corresponding files have actually been published. No new software license is granted by this documentation update.
+Taskbar Touch is planned to be available free of charge. The source snapshot is publicly viewable; compiled release downloads are not yet published. Public source visibility and free-of-charge distribution do not imply an open-source license. No new software license is granted by this publication; copyright and third-party rights remain applicable.
 
 ## Author
 

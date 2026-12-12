@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+<resheader name="version"><value>2.0</value></resheader>
+<resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+<resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+<data name="Text_59278a84142e" xml:space="preserve"><value>Démarrage...</value></data>
+<data name="Text_8fc23ac3fa5a" xml:space="preserve"><value>Taskbar Touch — Agent Windows R10</value></data>
+<data name="Text_e671008bee04" xml:space="preserve"><value>Connexion &amp; appareils</value></data>
+<data name="Text_f28f1ec7fbd8" xml:space="preserve"><value>Écrans et fenêtres</value></data>
+<data name="Text_08c60ac679a5" xml:space="preserve"><value>Aide &amp; diagnostic</value></data>
+<data name="Text_a39f3f131ac5" xml:space="preserve"><value>Lancer l'agent à l'ouverture de ma session Windows</value></data>
+<data name="Text_04254de7f3f9" xml:space="preserve"><value>Sélectionne une fenêtre Chrome ou une PWA pour voir son identité Windows.</value></data>
+<data name="Text_88b76b4f5bc6" xml:space="preserve"><value>Taskbar Touch · Agent Windows</value></data>
+<data name="Text_8a214f642822" xml:space="preserve"><value>Application en zone de notification ; association une seule fois.</value></data>
+<data name="Text_ee120b36e720" xml:space="preserve"><value>Adresse réseau locale</value></data>
+<data name="Text_aaf5ea95c361" xml:space="preserve"><value>Code d'association temporaire</value></data>
+<data name="Text_8bc58e80d1b6" xml:space="preserve"><value>Générer un nouveau code</value></data>
+<data name="Text_76c51a178bda" xml:space="preserve"><value>Empreinte HTTPS : comparez avec le téléphone au premier appairage</value></data>
+<data name="Text_0c15f5ef67d9" xml:space="preserve"><value>Appareils de confiance</value></data>
+<data name="Text_b2c124536d21" xml:space="preserve"><value>Nom</value></data>
+<data name="Text_aede0991eb99" xml:space="preserve"><value>Date d'association</value></data>
+<data name="Text_959e80693a5b" xml:space="preserve"><value>Supprimer l'appareil sélectionné</value></data>
+<data name="Text_3c23d136237b" xml:space="preserve"><value>Révoquer cet appareil ? Il devra être réassocié.</value></data>
+<data name="Text_d743070540a1" xml:space="preserve"><value>Confirmation</value></data>
+<data name="Text_483f8fa64198" xml:space="preserve"><value>Écrans Windows détectés automatiquement (aucun réglage modifié)</value></data>
+<data name="Text_c61a9f55d325" xml:space="preserve"><value>Écran</value></data>
+<data name="Text_28b1f7cb2f0c" xml:space="preserve"><value>Résolution</value></data>
+<data name="Text_e03d35a14998" xml:space="preserve"><value>Position X / Y</value></data>
+<data name="Text_e3d11242200f" xml:space="preserve"><value>Orientation</value></data>
+<data name="Text_78e7920010aa" xml:space="preserve"><value>Titre</value></data>
+<data name="Text_95b9fb951345" xml:space="preserve"><value>Détection</value></data>
+<data name="Text_5689522ee473" xml:space="preserve"><value>Fenêtres ouvertes · Agent R10 (v0.4.0) · sélectionnez une ligne pour le diagnostic PWA</value></data>
+<data name="Text_1886a9699c4b" xml:space="preserve"><value>Navigateur / à vérifier</value></data>
+<data name="Text_094440ac28f9" xml:space="preserve"><value>Application Windows</value></data>
+<data name="Text_433188d9d1a0" xml:space="preserve"><value>Diagnostic indisponible</value></data>
+<data name="Text_cef3b039c3b9" xml:space="preserve"><value>Connexion Chrome / Edge · Native Messaging</value></data>
+<data name="Text_fe51d1687229" xml:space="preserve"><value>L'extension communique uniquement avec l'agent Windows de votre session. Un seul TaskbarTouch.Agent.exe assure le tray et le pont local.</value></data>
+<data name="Text_2f17b7704ae8" xml:space="preserve"><value>1. Liaison automatique</value></data>
+<data name="Text_a63180af220e" xml:space="preserve"><value>L'extension R10 possède un ID stable : l'agent la reconnaît sans lire vos profils Chrome/Edge. Si une extension n'est pas trouvée, l'association manuelle ci-dessous reste disponible.</value></data>
+<data name="Text_053c9c5b5bfe" xml:space="preserve"><value>Détecter / réparer automatiquement</value></data>
+<data name="Text_cca1350effea" xml:space="preserve"><value>Connexion Chromium</value></data>
+<data name="Text_2acfc6e21f9a" xml:space="preserve"><value>2. Association par ID — secours fiable</value></data>
+<data name="Text_314f8e9c0d8e" xml:space="preserve"><value>Chrome : chrome://extensions → Mode développeur → copier l'ID de Taskbar Touch</value></data>
+<data name="Text_aa1efd5238b6" xml:space="preserve"><value>Edge : edge://extensions → Mode développeur → copier l'ID de Taskbar Touch</value></data>
+<data name="Text_c1b938787a66" xml:space="preserve"><value>Associer les ID et réparer la connexion</value></data>
+<data name="Text_0534b16ffa8b" xml:space="preserve"><value>Association enregistrée</value></data>
+<data name="Text_4f47d85b0a2d" xml:space="preserve"><value>ID d'extension incorrect</value></data>
+<data name="Text_ac1764ef32de" xml:space="preserve"><value>Les ID autorisés restent enregistrés au redémarrage. Le pont se répare aussi après déplacement de l'EXE. Quitter l'agent ne supprime pas l'association. Les extensions non autorisées n'ont aucun accès.</value></data>
+<data name="Text_e9cbf1109b2f" xml:space="preserve"><value>Le pont utilise Native Messaging et des pipes locaux Windows, sans port Internet.</value></data>
+<data name="Text_5aed35af5147" xml:space="preserve"><value>Démarrage rapide</value></data>
+<data name="Text_3bc8408be5e7" xml:space="preserve"><value>Pare-feu</value></data>
+<data name="Text_3ef6cc6e2877" xml:space="preserve"><value>Ouvrir les journaux</value></data>
+<data name="Text_4ff1d39970ff" xml:space="preserve"><value>1. Ouvrez Taskbar Touch sur Android et acceptez le Wi-Fi.
+2. L'application trouve normalement ce PC automatiquement.
+3. Au premier appairage, entrez sur le téléphone le code affiché ici.
+4. Le certificat HTTPS reste mémorisé : reconnexion sans PIN.
+5. Les boutons numérotés envoient la fenêtre sur l'écran Windows correspondant.
+
+Si la découverte échoue : saisissez l'adresse IP de ce PC (port 18766) dans Android.
+Si le réseau bloque les échanges Wi-Fi entre clients, contactez l'administrateur du réseau.</value></data>
+<data name="Text_50e89291523d" xml:space="preserve"><value>Autoriser sur le réseau privé : TCP 18766, UDP 18767, et mDNS UDP 5353. Ne pas ouvrir les ports à Internet. Des commandes de pare-feu facultatives sont dans scripts/.
+Sur un PC professionnel, demandez l'accord du service informatique.</value></data>
+<data name="Text_1554737df5c4" xml:space="preserve"><value>● Service actif — HTTPS port 18766</value></data>
+<data name="Text_4a1228c2a98b" xml:space="preserve"><value>● Service arrêté</value></data>
+<data name="Text_bdfd051f94f0" xml:space="preserve"><value>Ouvrir Taskbar Touch</value></data>
+<data name="Text_8ab37b111ad7" xml:space="preserve"><value>Afficher le code d'association</value></data>
+<data name="Text_ef5c67788663" xml:space="preserve"><value>Ouvrir le dossier de diagnostics</value></data>
+<data name="Text_fb6d77b46c8d" xml:space="preserve"><value>Quitter complètement</value></data>
+<data name="Text_5290ce98dfe4" xml:space="preserve"><value>Taskbar Touch — démarrage...</value></data>
+<data name="Text_bb03c4a9b310" xml:space="preserve"><value>Taskbar Touch — actif (HTTPS 18766)</value></data>
+<data name="Text_e97de105f8a1" xml:space="preserve"><value>Taskbar Touch — réseau indisponible</value></data>
+<data name="Text_9145349d58ca" xml:space="preserve"><value>ID Chrome · 32 lettres a-p</value></data>
+<data name="Text_1f238cc1378d" xml:space="preserve"><value>ID Edge · 32 lettres a-p</value></data>
+<data name="Text_3570d53740fc" xml:space="preserve"><value>Langue locale (le smartphone reste prioritaire)</value></data>
+<data name="Text_0ccf868b50fa" xml:space="preserve"><value>Barre des tâches : masquage automatique</value></data>
+<data name="Text_4359bdb6f971" xml:space="preserve"><value>Barre des tâches : affichage normal</value></data>
+<data name="Text_7cfd454174f5" xml:space="preserve"><value>Préférence pilotée par le smartphone connecté</value></data>
+<data name="Design_eacef71ef0d8" xml:space="preserve"><value>Connexion locale</value></data><data name="Design_47ddd0da6146" xml:space="preserve"><value>Votre téléphone pilote les fenêtres de ce PC, sur votre réseau local.</value></data><data name="Design_365017cd61c5" xml:space="preserve"><value>Associer un smartphone</value></data><data name="Design_4d42835578f4" xml:space="preserve"><value>Fenêtres ouvertes</value></data><data name="Design_94ea3765a0da" xml:space="preserve"><value>Le PC reste sous votre contrôle.</value></data><data name="Design_619e5430bc90" xml:space="preserve"><value>Revenir au tray</value></data><data name="Design_b7123e70f4fb" xml:space="preserve"><value>Association manuelle de secours</value></data><data name="Design_be382430383c" xml:space="preserve"><value>Utiliser uniquement si la liaison automatique échoue.</value></data><data name="Design_addc12a8f809" xml:space="preserve"><value>Clair</value></data><data name="Design_9a3477edfb6a" xml:space="preserve"><value>Sombre</value></data><data name="Design_573a30914f3e" xml:space="preserve"><value>Bleu</value></data><data name="Design_ccd3bc7eac6c" xml:space="preserve"><value>Vert</value></data><data name="Design_78e7771b8b46" xml:space="preserve"><value>Orange</value></data><data name="Design_2a36428839a3" xml:space="preserve"><value>Violet</value></data><data name="Design_e10d850954a8" xml:space="preserve"><value>Rose</value></data><data name="Design_cf9760dd78a4" xml:space="preserve"><value>Apparence de l'agent</value></data><data name="Design_a9e5a913fca6" xml:space="preserve"><value>Même identité visuelle que le téléphone. Réglage local à cet agent.</value></data><data name="Design_9d130d0cea96" xml:space="preserve"><value>Barre des tâches Windows</value></data><data name="Design_8711492b254e" xml:space="preserve"><value>Écrans</value></data><data name="Design_3e419b4ff502" xml:space="preserve"><value>Appareils</value></data><data name="Design_a7a983b860e4" xml:space="preserve"><value>onglets</value></data><data name="Design_f71094c30160" xml:space="preserve"><value>Portrait</value></data><data name="Design_ddd784bbd3e2" xml:space="preserve"><value>Paysage</value></data><data name="Design_8f462c63c39a" xml:space="preserve"><value>Taskbar Touch — Agent Windows R10.2-HF1</value></data></root>
