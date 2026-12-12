@@ -2,7 +2,7 @@
 
 > Interactive Windows taskbar mirroring and control from a smartphone.
 
-**Repository status:** Public project showcase · Documentation only
+**Repository status:** Public project showcase · Free distribution in preparation · Documentation only
 
 ## Overview
 
@@ -90,7 +90,9 @@ This repository is a public documentation showcase, not a software distribution.
 
 ## Roadmap
 
-Document the interaction model, refine synchronization and add visual demonstrations.
+Prepare a free public release, document the interaction model, refine synchronization and add genuine visual demonstrations.
+
+See the [release preparation checklist](docs/RELEASE-PREPARATION.md) for planned deliverables, validation and publication steps.
 
 ## Source and build status
 
@@ -102,7 +104,7 @@ No new APK or Windows executable has been compiled or validated during this docu
 
 ## Availability & Licensing
 
-This repository currently provides documentation only. Source and binary availability will be stated here once the corresponding files have actually been published. No new software license is granted by this documentation update.
+Taskbar Touch is planned to be available free of charge. Downloadable builds are not yet published; the repository currently provides documentation only. Free-of-charge distribution does not imply open-source licensing. Source and binary availability will be stated here once the corresponding files have actually been published. No new software license is granted by this documentation update.
 
 ## Author
 
