@@ -40,11 +40,25 @@ flowchart LR
 
 ## Technology Stack
 
-Windows, Google Chrome extensions, mobile application development and inter-application communication.
+Android, C#/.NET (Windows agent in the reviewed revision), Windows APIs and Chromium browser extensions.
 
 ## Engineering Focus
 
 Cross-platform integration, Windows window management, Chromium browser integration and touch interface design. PWA-specific behavior remains a separate compatibility validation topic.
+
+### Implementation details
+
+A previously reviewed development revision (0.4.1 R10.1) combined a native Android application, a C#/.NET Windows agent and Chromium browser extensions.
+
+- **Desktop integration:** the Windows agent represents desktop windows and display information for the mobile interface.
+- **Window management:** native Windows window handles (HWND) are relevant to identifying individual windows and applying window actions. Windows foreground-activation policies can affect whether an action succeeds.
+- **Browser integration:** Chrome and Edge extensions complement native window information with browser tab data.
+- **Display management:** multi-monitor selection and display-aware presentation organize the available desktop controls.
+- **Mobile interface:** touch-oriented controls and adaptive presentation support interaction without streaming a full desktop session.
+
+### Engineering challenges
+
+Application identity is not always equivalent to process identity: Chromium PWAs may share browser processes. Earlier development investigated AppUserModelID, window-specific icon handling and application grouping to address this distinction. Complete PWA compatibility remains a validation topic, not a universal support claim. Exact current framework versions and communication details await the latest source review.
 
 ## Operational Value
 
