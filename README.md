@@ -40,7 +40,15 @@ flowchart LR
 
 ## Technology Stack
 
-Android, C#/.NET (Windows agent in the reviewed revision), Windows APIs and Chromium browser extensions.
+The recovered R10.2-HF2 source snapshot confirms the following component versions and build configuration.
+
+| Component | Technology | Version |
+| --- | --- | --- |
+| Android application | Kotlin 2.0.21, Android Gradle Plugin 8.10.1, Gradle 8.11.1, JDK 17 | 0.4.2-r10.2-hf1 (version code 23) |
+| Windows agent | C# 12, .NET 8, Windows Forms, ASP.NET Core framework | 0.4.2.1 |
+| Browser extension | JavaScript, Chromium Manifest V3, native messaging | 0.4.2.1 |
+
+The Android build configuration specifies minimum API 26 and compile/target API 36. The extension manifest specifies Chrome 116 or later. These are configuration requirements, not a fully tested compatibility matrix.
 
 ## Engineering Focus
 
@@ -48,7 +56,7 @@ Cross-platform integration, Windows window management, Chromium browser integrat
 
 ### Implementation details
 
-A previously reviewed development revision (0.4.1 R10.1) combined a native Android application, a C#/.NET Windows agent and Chromium browser extensions.
+The R10.2-HF2 source snapshot combines a native Android application, a C#/.NET Windows agent and Chromium browser extensions. HF2 targets Windows compilation repairs while retaining the Android and extension versions from HF1.
 
 - **Desktop integration:** the Windows agent represents desktop windows and display information for the mobile interface.
 - **Window management:** native Windows window handles (HWND) are relevant to identifying individual windows and applying window actions. Windows foreground-activation policies can affect whether an action succeeds.
@@ -58,7 +66,7 @@ A previously reviewed development revision (0.4.1 R10.1) combined a native Andro
 
 ### Engineering challenges
 
-Application identity is not always equivalent to process identity: Chromium PWAs may share browser processes. Earlier development investigated AppUserModelID, window-specific icon handling and application grouping to address this distinction. Complete PWA compatibility remains a validation topic, not a universal support claim. Exact current framework versions and communication details await the latest source review.
+Application identity is not always equivalent to process identity: Chromium PWAs may share browser processes. Earlier development investigated AppUserModelID, window-specific icon handling and application grouping to address this distinction. Complete PWA compatibility remains a validation topic, not a universal support claim. The recovered snapshot uses LAN discovery through Android DNS-SD/mDNS with UDP broadcast fallback, HTTPS with certificate fingerprint verification and pinning, and Android Keystore-backed AES-GCM protection of locally stored pairing information. The extension uses Chromium native messaging. These mechanisms were identified by static source inspection, not by an independent security audit.
 
 ## Operational Value
 
@@ -84,9 +92,17 @@ This repository is a public documentation showcase, not a software distribution.
 
 Document the interaction model, refine synchronization and add visual demonstrations.
 
+## Source and build status
+
+The R10.2-HF2 source snapshot has been recovered and reviewed. Source publication and downloadable builds are being prepared; they are not yet available in this repository.
+
+The Android build script expects JDK 17 and Android SDK platform 36. It invokes the Gradle wrapper to produce a debug APK. The Windows build targets .NET 8 and provides a portable executable publishing script. The browser component can be loaded as an unpacked Chrome/Edge extension. Matching versions of the three components should be used.
+
+No new APK or Windows executable has been compiled or validated during this documentation update. A debug APK is not a production-signed release.
+
 ## Availability & Licensing
 
-The application source code and binaries are not distributed through this repository. No software license or permission to use the underlying application is granted by this showcase.
+This repository currently provides documentation only. Source and binary availability will be stated here once the corresponding files have actually been published. No new software license is granted by this documentation update.
 
 ## Author
 
