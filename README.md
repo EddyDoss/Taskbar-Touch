@@ -80,7 +80,7 @@ See the [workflow and operational impact case study](docs/BUSINESS-IMPACT.md) fo
 
 ## Screenshots & Demonstrations
 
-Visual demonstrations and screenshots will be added as the public documentation evolves.
+Existing Android design references, browser-extension test fixtures and an English promotional video have been recovered. They are being prepared for publication; mockups and simulated fixtures will be labeled as such, rather than presented as current live screenshots.
 
 ## Project Status
 
@@ -93,6 +93,10 @@ This repository is a public documentation showcase, not a software distribution.
 Prepare a free public release, document the interaction model, refine synchronization and add genuine visual demonstrations.
 
 See the [release preparation checklist](docs/RELEASE-PREPARATION.md) for planned deliverables, validation and publication steps.
+
+## Installation
+
+See the [installation and pairing guide](docs/INSTALLATION.md) for requirements, local network configuration, Android pairing, optional Chrome/Edge setup and troubleshooting. Downloadable Windows and Android builds are not yet published.
 
 ## Source and build status
 
