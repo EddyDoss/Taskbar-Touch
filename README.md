@@ -46,6 +46,16 @@ Windows, Google Chrome extensions, mobile application development and inter-appl
 
 Cross-platform integration, Windows window management, Chromium browser integration and touch interface design. PWA-specific behavior remains a separate compatibility validation topic.
 
+## Operational Value
+
+A smartphone provides an additional touch-oriented control surface for desktop windows, displays and browser tabs without occupying the primary display.
+
+- Alternative navigation between desktop applications and browser tabs.
+- Touch-oriented window and display controls.
+- Keeps the main screen available for the primary task.
+
+See the [workflow and operational impact case study](docs/BUSINESS-IMPACT.md) for a representative workflow, process diagrams, limitations and evaluation criteria.
+
 ## Screenshots & Demonstrations
 
 Visual demonstrations and screenshots will be added as the public documentation evolves.
